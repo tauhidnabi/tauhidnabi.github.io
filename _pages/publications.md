@@ -21,6 +21,9 @@ Please also check <u><a href="https://scholar.google.com/citations?user=kPfhelMA
 .venue-sigcomm { background-color: #1d4ed8; }
 .venue-ieee { background-color: #15803d; }
 .venue-arxiv { background-color: #b45309; }
+.venue-tprc { background-color: #0f766e; }
+.venue-compass { background-color: #be185d; }
+.venue-isoc { background-color: #0369a1; }
 .pub-entry { margin-bottom: 1.8em; }
 .pub-title { font-weight: bold; font-size: 1em; }
 .pub-meta { color: #555; font-size: 0.9em; margin: 2px 0; }
@@ -102,10 +105,45 @@ Please also check <u><a href="https://scholar.google.com/citations?user=kPfhelMA
 </div>
 </div>
 
-# Presentations & Technical Notes
+# Invited Talks & Presentations
 
 <div class="pub-entry">
-<span class="pub-venue" style="background-color:#0f766e; display:inline-block; padding:2px 8px; border-radius:4px; font-size:0.75em; font-weight:bold; color:white; margin-right:6px;">TPRC</span>
+<span class="pub-venue venue-isoc">ISOC Pulse</span>
+<span class="pub-title">NetBreakout: A Scalable Methodology for Mapping Mobile Network Egress Topology</span><br>
+<span class="pub-meta">Internet Society Pulse Research Week</span><br>
+<div class="pub-links">
+<a href="{{ site.baseurl }}/pdfs/netbreakout_prime-imc-2025.pdf">Paper</a>
+</div>
+</div>
+
+<div class="pub-entry">
+<span class="pub-venue venue-sigcomm">ACM SIGCOMM</span>
+<span class="pub-title">Measuring the Unmeasured: Mobile Broadband Inequality in the Global South</span><br>
+<span class="pub-meta">Poster Presentation · ACM SIGCOMM 2026 Posters and Demos, Denver, CO, USA, Aug 17–21, 2026</span><br>
+<div class="pub-links">
+<a href="{{ site.baseurl }}/pdfs/signalsense_poster_nabi_sigcomm-2026.pdf">Poster</a>
+<a href="{{ site.baseurl }}/pdfs/poster_signal-sense_sigcomm-2026.pdf">Paper</a>
+</div>
+</div>
+
+<div class="pub-entry">
+<span class="pub-venue venue-compass">ACM COMPASS</span>
+<span class="pub-title">Signal Sense: Investigating Mobile Broadband Inequality in the Global South</span><br>
+<span class="pub-meta">Doctoral Consortium Poster · <a href="https://compass.acm.org/">ACM COMPASS 2025</a></span><br>
+</div>
+
+<div class="pub-entry">
+<span class="pub-venue venue-imc">ACM IMC</span>
+<span class="pub-title">Red is Sus: Automated Identification of Low-Quality Service Availability Claims in the US National Broadband Map</span><br>
+<span class="pub-meta">Conference Talk · ACM Internet Measurement Conference (IMC '24), Madrid, Spain, Nov 4–6, 2024</span><br>
+<div class="pub-links">
+<a href="{{ site.baseurl }}/pdfs/red-is-sus_imc-2024.pdf">Paper</a>
+<a href="https://github.com/spin-vt/red_is_sus">Dataset</a>
+</div>
+</div>
+
+<div class="pub-entry">
+<span class="pub-venue venue-tprc">TPRC</span>
 <span class="pub-title">Automated Identification of Low-Quality Service Availability Claims in the US National Broadband Map</span><br>
 <span class="pub-meta">Poster Presentation · <a href="https://www.tprcweb.com/">TPRC-2023</a>, Washington D.C., USA, Sep 22, 2023</span>
 </div>
