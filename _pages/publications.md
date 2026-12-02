@@ -107,12 +107,12 @@ For an updated list, please check <u><a href="https://scholar.google.com/citatio
 </div>
 </div>
 
-# Invited Talks & Presentations
+# Talks & Presentations
 
 <div class="pub-entry">
 <span class="pub-venue venue-isoc">ISOC Pulse</span>
 <span class="pub-title">NetBreakout: Mapping Mobile Network Egress Infrastructure to Assess Internet Resilience</span><br>
-<span class="pub-meta">Invited Talk · Internet Society Pulse Research Week 2026, Istanbul, Türkiye, Dec 1–4, 2026</span><br>
+<span class="pub-meta">Invited Talk · <a href="https://pulse.internetsociety.org/en/events/pulse-research-week-2026/" target="_blank">Internet Society Pulse Research Week 2026</a>, Istanbul, Türkiye, Dec 1–4, 2026</span><br>
 <div class="pub-links">
 <a href="{{ site.baseurl }}/pdfs/netbreakout_isoc-pulse-2026_slides.pdf">Slides</a>
 <a href="https://youtu.be/UZrJq6RXXSQ" target="_blank">Video</a>
