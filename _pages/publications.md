@@ -122,8 +122,8 @@ Please also check <u><a href="https://scholar.google.com/citations?user=kPfhelMA
 <span class="pub-title">Measuring the Unmeasured: Mobile Broadband Inequality in the Global South</span><br>
 <span class="pub-meta">Poster Presentation · ACM SIGCOMM 2026 Posters and Demos, Denver, CO, USA, Aug 17–21, 2026</span><br>
 <div class="pub-links">
-<a href="{{ site.baseurl }}/pdfs/signalsense_poster_nabi_sigcomm-2026.pdf">Poster</a>
 <a href="{{ site.baseurl }}/pdfs/poster_signal-sense_sigcomm-2026.pdf">Paper</a>
+<a href="{{ site.baseurl }}/pdfs/signalsense_poster_nabi_sigcomm-2026.pdf">Poster</a>
 </div>
 </div>
 
