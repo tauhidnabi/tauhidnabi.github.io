@@ -4,7 +4,9 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-Please also check <u><a href="https://scholar.google.com/citations?user=kPfhelMAAAAJ&hl=en&inst=13410158990364976897">my Google Scholar profile</a>.</u>
+For an updated list, please check <u><a href="https://scholar.google.com/citations?user=kPfhelMAAAAJ&hl=en&inst=13410158990364976897">my Google Scholar profile</a>.</u>
+
+<small><em>Publications appear under my formal name, Syed Tauhidun Nabi.</em></small>
 
 <style>
 .pub-venue {
