@@ -130,7 +130,7 @@ Please also check <u><a href="https://scholar.google.com/citations?user=kPfhelMA
 <div class="pub-entry">
 <span class="pub-venue venue-compass">ACM COMPASS</span>
 <span class="pub-title">Signal Sense: Investigating Mobile Broadband Inequality in the Global South</span><br>
-<span class="pub-meta">Doctoral Consortium Poster · <a href="https://2025.compass.acm.org/">ACM COMPASS 2025</a>, University of Toronto, Toronto, Canada, Jul 22–25, 2025</span><br>
+<span class="pub-meta">Doctoral Consortium · <a href="https://2025.compass.acm.org/">ACM COMPASS 2025</a>, University of Toronto, Toronto, Canada, Jul 22–25, 2025</span><br>
 <div class="pub-links">
 <a href="{{ site.baseurl }}/pdfs/signal-sense_compass-dc_2025_paper.pdf">Paper</a>
 <a href="{{ site.baseurl }}/pdfs/signal-sense_compass-dc_2025_poster.pdf">Poster</a>
